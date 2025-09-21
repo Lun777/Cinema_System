@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cinemasystemclient.controllers.PosterPage">
+   <top>
+
+   </top>
+   <center>
+      <ScrollPane fitToHeight="true" fitToWidth="true" prefHeight="600" prefWidth="900">
+         <AnchorPane prefHeight="874.0" prefWidth="910.0">
+            <ImageView fx:id="image" fitHeight="300.0" fitWidth="300.0" layoutX="117.0" layoutY="27.0" pickOnBounds="true">
+               <image>
+                  <Image url="https://relaza.com/sites/default/files/styles/medium/public/pictures/picture-30864-1618590369.png?itok=EzJbJap9" />
+               </image>
+            </ImageView>
+            <Label fx:id="title" layoutX="435.0" layoutY="26.0" prefHeight="30.0" prefWidth="367.0" text="Title">
+               <font>
+                  <Font name="Georgia Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label fx:id="genre" layoutX="435.0" layoutY="62.0" prefHeight="20.0" prefWidth="366.0" text="Жанр: " textFill="#616161">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="director" layoutX="435.0" layoutY="89.0" prefHeight="20.0" prefWidth="367.0" text="Режиссёр: " textFill="#616161">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="releaseDate" layoutX="435.0" layoutY="115.0" prefHeight="20.0" prefWidth="367.0" text="Дата выхода: " textFill="#616161">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="435.0" layoutY="138.0" prefHeight="27.0" prefWidth="142.0" text="Описание">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="description" alignment="TOP_LEFT" layoutX="435.0" layoutY="165.0" prefHeight="164.0" prefWidth="367.0" text="Описание" wrapText="true" />
+            <FontAwesomeIcon fx:id="dislikeIcon" onMouseClicked="#dislikeClicked" glyphName="THUMBS_ALT_DOWN" layoutX="273.0" layoutY="377.0" size="3em" />
+            <FontAwesomeIcon fx:id="likeIcon" onMouseClicked="#likeClicked" glyphName="THUMBS_ALT_UP" layoutX="184.0" layoutY="377.0" size="3em" />
+            <Label fx:id="likes" layoutX="223.0" layoutY="356.0" text="Label" textFill="#02f235">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="dislikes" layoutX="313.0" layoutY="355.0" text="Label" textFill="RED">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+             <AnchorPane fx:id="commentPane" layoutX="200.0" layoutY="423.0" prefHeight="450" prefWidth="500" style="-fx-border-color: black;">
+
+             </AnchorPane>
+         </AnchorPane>
+      </ScrollPane>
+   </center>
+</BorderPane>

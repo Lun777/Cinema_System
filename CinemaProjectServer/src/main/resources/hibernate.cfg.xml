@@ -1,0 +1,43 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">root</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/Cinema</property>
+        <property name="hibernate.temp.use_jdbc_metadata_defaults">false</property>
+        <property name="hibernate.jdbc.use_get_generated_keys">true</property>
+        <property name="hibernate.jdbc.use_scrollable_resultset">true</property>
+
+
+
+        <property name="connection_pool_size">10</property>
+        <property name="hibernate.jdbc.batch_size">20</property>
+        <property name="hibernate.hikari.idleTimeout">300000</property>
+        <property name="hibernate.hikari.connectionTimeout">20000</property>
+
+<!--        <property name="hbm2ddl.auto">validate</property>-->
+
+        <property name="show_sql">false</property>
+
+
+
+        <mapping class="com.server.schemas.CinemaRoom"/>
+        <mapping class="com.server.schemas.User"/>
+        <mapping class="com.server.schemas.Genre"/>
+        <mapping class="com.server.schemas.Movie"/>
+        <mapping class="com.server.schemas.Seance"/>
+        <mapping class="com.server.schemas.Poster"/>
+        <mapping class="com.server.schemas.Comment"/>
+        <mapping class="com.server.schemas.Rating"/>
+        <mapping class="com.server.schemas.Seat"/>
+        <mapping class="com.server.schemas.SeatReservation"/>
+        <mapping class="com.server.schemas.Ticket"/>
+        <mapping class="com.server.schemas.UserData"/>
+
+    </session-factory>
+</hibernate-configuration>

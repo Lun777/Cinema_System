@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.cinemasystemclient.controllers.CRUD.AddMovie"
+            style="-fx-padding: 20; -fx-background-color: white; -fx-alignment: center;" prefWidth="400" prefHeight="600">
+    <VBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+        <Label text="Добавление фильма" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2d3e50;" />
+        <TextField fx:id="filmNameField" promptText="Название фильма" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+            <ComboBox fx:id="hoursBox" promptText="Часы" style="-fx-pref-width: 80; -fx-padding: 5;" />
+            <ComboBox fx:id="minutesBox" promptText="Минуты" style="-fx-pref-width: 80; -fx-padding: 5;" />
+        </HBox>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+            <ComboBox fx:id="yearsBox" onAction="#getDays" promptText="Год" style="-fx-pref-width: 80; -fx-padding: 5;" />
+            <ComboBox fx:id="monthsBox" onAction="#getDays" promptText="Месяц" style="-fx-pref-width: 80; -fx-padding: 5;" />
+            <ComboBox fx:id="daysBox" promptText="День" style="-fx-pref-width: 80; -fx-padding: 5;" />
+        </HBox>
+        <TextField fx:id="directorField" promptText="Режиссёр" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <ComboBox fx:id="genresBox" promptText="Жанр" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+            <Button fx:id="cancelButton" onAction="#closeModal" text="Отмена" prefWidth="120" style="-fx-background-color: #f1f1f1; -fx-border-radius: 5; -fx-font-size: 14px;" />
+            <Button fx:id="addButton" onAction="#addMovie" text="Добавить" prefWidth="120" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-border-radius: 5; -fx-font-size: 14px;" />
+        </HBox>
+    </VBox>
+</AnchorPane>

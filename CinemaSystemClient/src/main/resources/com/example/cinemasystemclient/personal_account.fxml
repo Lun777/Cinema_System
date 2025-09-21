@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #f0f4f8;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cinemasystemclient.controllers.PersonalAccount">
+   <top>
+
+   </top>
+   <center>
+      <SplitPane dividerPositions="0.29797979797979796" prefHeight="160.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <items>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" style="-fx-background-color: #ffffff; -fx-padding: 15;">
+               <children>
+                  <ImageView fx:id="iconView" fitHeight="200.0" fitWidth="200.0" layoutX="33.0" layoutY="89.0" pickOnBounds="true" preserveRatio="true">
+                     <clip>
+                        <Circle layoutX="100" layoutY="100" radius="100" />
+                     </clip>
+                  </ImageView>
+                  <Label fx:id="loginLabel" alignment="BASELINE_CENTER" layoutX="32.0" layoutY="302.0" prefHeight="35.0" prefWidth="202.0" style="-fx-font-weight: bold;" text="Login" textFill="#2c3e50">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIcon fx:id="changePictIcon" glyphName="PENCIL" layoutX="225.0" layoutY="85.0" onMouseClicked="#changeIcon" size="20" />
+                  <FontAwesomeIcon fx:id="changeLoginIcon" glyphName="PENCIL" layoutX="224.0" layoutY="296.0" onMouseClicked="#changeLogin" size="20" />
+                  <TextField fx:id="pictureField" layoutX="33.0" layoutY="189.0" prefHeight="26.0" prefWidth="200.0" style="-fx-background-color: transparent; -fx-border-color: #0598FF; -fx-border-width: 0px 0px 2px 0px;" visible="false" />
+                  <TextField fx:id="loginField" layoutX="33.0" layoutY="306.0" prefHeight="26.0" prefWidth="200.0" style="-fx-background-color: transparent; -fx-border-color: #0598FF; -fx-border-width: 0px 0px 2px 0px;" visible="false" />
+                  <Button fx:id="savePictButton" layoutX="54.0" layoutY="240.0" mnemonicParsing="false" onAction="#saveIcon" style="-fx-background-color: #008000; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Сохранить" visible="false" />
+                  <Button fx:id="saveLoginButton" layoutX="54.0" layoutY="358.0" mnemonicParsing="false" onAction="#saveLogin" style="-fx-background-color: #008000; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Сохранить" visible="false" />
+                  <Button fx:id="cancelPictButton" layoutX="149.0" layoutY="240.0" mnemonicParsing="false" onAction="#cancelIcon" style="-fx-background-color: #808080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Отмена" visible="false" />
+                  <Button fx:id="cancelLoginButton" layoutX="149.0" layoutY="358.0" mnemonicParsing="false" onAction="#cancelLogin" style="-fx-background-color: #808080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Отмена" visible="false" />
+                  <Label fx:id="pictErrLabel" layoutX="33.0" layoutY="217.0" prefHeight="18.0" prefWidth="200.0" text="Label" visible="false">
+                     <font>
+                        <Font size="8.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="loginErrLabel" layoutX="33.0" layoutY="334.0" prefHeight="18.0" prefWidth="200.0" text="Label" visible="false">
+                     <font>
+                        <Font size="8.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="32.0" layoutY="384.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Баланс:" />
+                  <Label fx:id="cashLabel" layoutX="105.0" layoutY="389.0" style="-fx-font-size: 14px;" text="60 р" />
+                  <Button fx:id="addCashButton" layoutX="28.0" layoutY="418.0" mnemonicParsing="false" onAction="#addCash" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Пополнить баланс" />
+                  <Label fx:id="addCashErrLabel" layoutX="28.0" layoutY="451.0" prefHeight="18.0" prefWidth="200.0" text="Label" visible="false" />
+                  <Button fx:id="deleteAccButton" layoutX="38.0" layoutY="485.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#deleteAcc" prefHeight="34.0" prefWidth="183.0" style="-fx-background-color: red; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10;" text="Удалить аккаунт">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <ScrollPane>
+               <AnchorPane minHeight="0.0" minWidth="0.0" prefWidth="610.0">
+                  <children>
+                     <AnchorPane layoutY="57.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="230.0" prefWidth="600.0" style="-fx-background-color: #c7d8e0; -fx-background-radius: 8; -fx-padding: 20;">
+                        <children>
+                           <TextField fx:id="fNameField" editable="false" layoutX="400.0" layoutY="25.0" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <TextField fx:id="lNameField" editable="false" layoutX="399.0" layoutY="72.0" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <TextField fx:id="emailField" editable="false" layoutX="399.0" layoutY="119.0" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <TextField fx:id="phoneField" editable="false" layoutX="399.0" layoutY="162.0" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+
+                           <Label fx:id="fNameLabel" layoutX="44.0" layoutY="25.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Имя" />
+                           <Label fx:id="lNameLabel" layoutX="42.0" layoutY="72.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Фамилия" />
+                           <Label fx:id="emailLabel" layoutX="42.0" layoutY="119.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Адрес электронной почты" />
+                           <Label fx:id="phoneLabel" layoutX="42.0" layoutY="166.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Номер телефона" />
+                           <Label fx:id="fNameErrLabel" layoutX="400.0" layoutY="68.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                           <Label fx:id="lNameErrLabel" layoutX="400.0" layoutY="119.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                           <Label fx:id="emailErrLabel" layoutX="399.0" layoutY="167.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                           <Label fx:id="phoneErrLabel" layoutX="400.0" layoutY="219.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                        </children>
+                     </AnchorPane>
+                     <Label layoutX="14.0" layoutY="12.0" style="-fx-font-size: 24px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Личные данные" />
+                     <Label layoutX="14.0" layoutY="299.0" style="-fx-font-size: 24px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Желаете изменить пароль?" />
+                     <AnchorPane layoutY="345.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="158.0" prefWidth="600.0" style="-fx-background-color: #c7d8e0; -fx-background-radius: 8; -fx-padding: 10;">
+                        <children>
+                           <PasswordField fx:id="oldPassField" editable="false" layoutX="400.0" layoutY="18.0" promptText="Введите старый пароль" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <PasswordField fx:id="newPassField1" editable="false" layoutX="400.0" layoutY="63.0" promptText="Введите новый пароль" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <PasswordField fx:id="newPassField2" editable="false" layoutX="400.0" layoutY="107.0" promptText="Повторите пароль" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;" />
+                           <Label fx:id="oldPassLabel" layoutX="36.0" layoutY="20.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Старый пароль" />
+                           <Label fx:id="newPassLabel1" layoutX="36.0" layoutY="64.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Новый пароль" />
+                           <Label fx:id="newPassLabel2" layoutX="36.0" layoutY="108.0" style="-fx-font-size: 18px; -fx-text-fill: #2c3e50;" text="Повторите пароль" />
+                           <Label fx:id="oldPassErrLabel" layoutX="399.0" layoutY="46.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                           <Label fx:id="newPassErrLabel1" layoutX="399.0" layoutY="91.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                           <Label fx:id="newPassErrLabel2" layoutX="399.0" layoutY="132.0" prefHeight="18.0" prefWidth="150.0" text="Label" visible="false">
+                              <font>
+                                 <Font size="8.0" />
+                              </font>
+                           </Label>
+                        </children>
+                     </AnchorPane>
+                     <Button fx:id="saveButton1" layoutX="538.0" layoutY="17.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#saveUserData" style="-fx-background-color: #008000; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Сохранить" visible="false" />
+                     <Button fx:id="saveButton2" layoutX="538.0" layoutY="345.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#saveUserPassword" style="-fx-background-color: #008000; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Сохранить" visible="false" />
+                     <Button fx:id="changeButton1" layoutX="523.0" layoutY="17.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#changeUserData" prefWidth="78.4" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Изменить" />
+                     <Button fx:id="changeButton2" layoutX="523.0" layoutY="303.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#changeUser" prefHeight="26.0" prefWidth="78.4" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Изменить" />
+                     <Button fx:id="cancelButton1" layoutX="445.0" layoutY="17.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#cancelUserDataChange" prefWidth="78.4" style="-fx-background-color: #808080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Отмена" visible="false" />
+                     <Button fx:id="cancelButton2" layoutX="445.0" layoutY="345.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#cancelUserChange" prefWidth="78.4" style="-fx-background-color: #808080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Отмена" visible="false" />
+                     <Label layoutX="14.0" layoutY="513.0" style="-fx-font-size: 24px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Билеты и бронирование" />
+                     <SplitPane dividerPositions="0.4" layoutY="552.0" prefWidth="600.0" style="-fx-background-color: #c7d8e0; -fx-background-radius: 8;">
+                       <items>
+                         <AnchorPane minHeight="0.0" minWidth="0.0" style="-fx-padding: 10;">
+                              <children>
+                                 <Label alignment="CENTER" layoutX="-2.0" prefHeight="40.0" prefWidth="240.0" style="-fx-font-size: 20px; -fx-text-fill: #2c3e50; -fx-font-weight: bold; -fx-border-width: 0px 0px 1px 0px; -fx-border-color: black;" text="Билеты" />
+                                 <Label fx:id="noTickets" layoutX="38.0" layoutY="53.0" style="-fx-font-size: 16px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Нет билетов" />
+                                 <VBox fx:id="tickets" layoutX="0" layoutY="40" spacing="10">
+
+                                 </VBox>
+                              </children>
+                           </AnchorPane>
+                         <AnchorPane minHeight="0.0" minWidth="0.0" prefWidth="100.0">
+                              <children>
+                                 <Label alignment="CENTER" prefHeight="40.0" prefWidth="358.0" style="-fx-font-size: 20px; -fx-text-fill: #2c3e50; -fx-font-weight: bold; -fx-border-width: 0px 0px 1px 0px; -fx-border-color: black;" text="Бронирование" />
+                                 <Label fx:id="noReservations" layoutX="100.0" layoutY="53.0" style="-fx-font-size: 16px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Нет забронированных мест" />
+                                 <VBox fx:id="reservations" layoutX="0" layoutY="40" spacing="10">
+
+                                 </VBox>
+                              </children>
+                           </AnchorPane>
+                       </items>
+                     </SplitPane>
+                  </children>
+               </AnchorPane>
+            </ScrollPane>
+         </items>
+      </SplitPane>
+   </center>
+</BorderPane>

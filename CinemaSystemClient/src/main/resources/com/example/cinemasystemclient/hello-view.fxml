@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/22.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <AnchorPane prefHeight="500.0" prefWidth="350.0" style="-fx-background-color: #0598ff;" BorderPane.alignment="CENTER">
+         <children>
+            <FontAwesomeIcon glyphName="CAMERA" layoutX="148.0" layoutY="182.0" size="50" />
+            <Text layoutX="95.0" layoutY="263.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MovieZone">
+               <font>
+                  <Font size="32.0" />
+               </font>
+            </Text>
+         </children></AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="200.0" prefWidth="350.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextField layoutX="101.0" layoutY="218.0" promptText="Логин" style="-fx-background-color: transparent; -fx-border-color: #0598ff; -fx-border-width: 0px 0px 2px 0px;" />
+            <PasswordField layoutX="100.0" layoutY="263.0" promptText="Пароль" style="-fx-background-color: transparent; -fx-border-color: #0598ff; -fx-border-width: 0px 0px 2px 0px;" />
+            <Button layoutX="149.0" layoutY="329.0" mnemonicParsing="false" style="-fx-background-color: #0589ff;" text="Войти" textFill="WHITE" />
+            <Hyperlink layoutX="179.0" layoutY="413.0" text="Зарегистрироваться" />
+            <FontAwesomeIcon glyphName="USER" layoutX="71.0" layoutY="242.0" size="20" wrappingWidth="11.028547286987305" />
+            <FontAwesomeIcon glyphName="KEY" layoutX="70.0" layoutY="291.0" size="20" />
+            <FontAwesomeIcon glyphName="USERS" layoutX="142.0" layoutY="105.0" size="50" />
+            <Text layoutX="103.0" layoutY="157.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Авторизация">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Text>
+            <Text layoutX="65.0" layoutY="429.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Нет учётной записи?" />
+         </children>
+      </AnchorPane>
+   </right>
+</BorderPane>

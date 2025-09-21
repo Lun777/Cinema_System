@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="root" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cinemasystemclient.controllers.AdminPanel">
+    <top>
+
+    </top>
+    <center>
+        <GridPane hgap="50.0" style="-fx-background-color: #5E4BFF; -fx-padding: 50;" vgap="50.0">
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="0" GridPane.rowIndex="0" GridPane.valignment="CENTER">
+                <Label prefHeight="26.0" prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Пользователь" />
+                <Label fx:id="addUserButton" onMouseClicked="#openAddUserModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="blockUserButton" onMouseClicked="#openBlockUserModal" style="-fx-background-color: #FF6B6B; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Блокировка" />
+                <Label fx:id="deleteUserButton" onMouseClicked="#openDeleteUserModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+
+            <!-- Жанр -->
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                <Label prefHeight="26.0" prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Жанр" />
+                <Label fx:id="addGenreButton" onMouseClicked="#openAddGenreModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="updateGenreButton" onMouseClicked="#openUpdateGenreModal" style="-fx-background-color: #FFC107; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Изменить" />
+                <Label fx:id="deleteGenreButton" onMouseClicked="#openDeleteGenreModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+
+            <!-- Фильм -->
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="2" GridPane.rowIndex="0">
+                <Label prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Фильм" />
+                <Label fx:id="addFilmButton" onMouseClicked="#openAddFilmModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="updateFilmButton" onMouseClicked="#openUpdateFilmModal" style="-fx-background-color: #FFC107; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Изменить" />
+                <Label fx:id="deleteFilmButton" onMouseClicked="#openDeleteFilmModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+
+            <!-- Афиша -->
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                <Label prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Афиша" />
+                <Label fx:id="addPosterButton" onMouseClicked="#openAddPosterModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="updatePosterButton" onMouseClicked="#openUpdatePosterModal" style="-fx-background-color: #FFC107; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Изменить" />
+                <Label fx:id="deletePosterButton" onMouseClicked="#openDeletePosterModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+
+            <!-- Сеанс -->
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                <Label prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Сеанс" />
+                <Label fx:id="addSeanceButton" onMouseClicked="#openAddSeanceModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="updateSeanceButton" onMouseClicked="#openUpdateSeanceModal" style="-fx-background-color: #FFC107; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Изменить" />
+                <Label fx:id="deleteSeanceButton" onMouseClicked="#openDeleteSeanceModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+
+            <!-- Кинозал -->
+            <VBox spacing="10" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                <Label prefWidth="200.0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #333333; -fx-alignment: center;" text="Кинозал" />
+                <Label fx:id="addCinemaRoomButton" onMouseClicked="#openAddCinemaRoomModal" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Добавить" />
+                <Label fx:id="updateCinemaRoomButton" onMouseClicked="#openUpdateCinemaRoomModal" style="-fx-background-color: #FFC107; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Изменить" />
+                <Label fx:id="deleteCinemaRoomButton" onMouseClicked="#openDeleteCinemaRoomModal" style="-fx-background-color: #FF5252; -fx-text-fill: white; -fx-padding: 10; -fx-background-radius: 5; -fx-alignment: center; -fx-pref-width: 200; -fx-font-weight: bold;" text="Удалить" />
+            </VBox>
+         <columnConstraints>
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+        </GridPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.cinemasystemclient.controllers.CRUD.AddSession"
+            style="-fx-padding: 20; -fx-background-color: white; -fx-alignment: center;" prefWidth="500" prefHeight="400">
+    <VBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+        <Label text="Добавление сеанса" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2d3e50;" />
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+            <ComboBox fx:id="beginYearsBox" onAction="#getBeginDays" promptText="Год начала" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="beginMonthsBox" onAction="#getBeginDays" promptText="Месяц начала" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="beginDaysBox" promptText="День начала" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="beginHoursBox" promptText="Часы начала" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="beginMinutesBox" promptText="Минуты начала" style="-fx-pref-width: 100;" />
+        </HBox>
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+            <ComboBox fx:id="endYearsBox" onAction="#getEndDays" promptText="Год конца" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="endMonthsBox" onAction="#getEndDays" promptText="Месяц конца" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="endDaysBox" promptText="День конца" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="endHoursBox" promptText="Часы конца" style="-fx-pref-width: 100;" />
+            <ComboBox fx:id="endMinutesBox" promptText="Минуты конца" style="-fx-pref-width: 100;" />
+        </HBox>
+        <TextField fx:id="priceField" promptText="Цена" style="-fx-pref-width: 300;" />
+        <ComboBox fx:id="movieBox" promptText="Выберите фильм" style="-fx-pref-width: 300;" />
+        <ComboBox fx:id="cinemaRoomBox" promptText="Выберите кинозал" style="-fx-pref-width: 300;" />
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+            <Button fx:id="cancelButton" onAction="#closeModal" text="Отмена" prefWidth="120" style="-fx-background-color: #f1f1f1; -fx-border-radius: 5; -fx-font-size: 14px;" />
+            <Button fx:id="addButton" onAction="#addSession" text="Добавить" prefWidth="120" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-border-radius: 5; -fx-font-size: 14px;" />
+        </HBox>
+    </VBox>
+</AnchorPane>

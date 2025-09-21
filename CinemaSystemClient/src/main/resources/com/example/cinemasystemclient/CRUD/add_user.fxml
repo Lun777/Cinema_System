@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.collections.FXCollections?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.cinemasystemclient.controllers.CRUD.AddUser"
+            style="-fx-padding: 20; -fx-background-color: white; -fx-alignment: center;" prefWidth="400" prefHeight="600" >
+    <VBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+        <Label text="Добавить пользователя" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2d3e50;" />
+        <TextField fx:id="loginField" promptText="Логин" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <PasswordField fx:id="passwordField" promptText="Пароль" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <ComboBox fx:id="roleBox" promptText="Роль" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <TextField fx:id="firstNameLabel" promptText="Имя" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <TextField fx:id="lastNameLabel" promptText="Фамилия" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <TextField fx:id="phoneNumberLabel" promptText="Номер телефона" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <TextField fx:id="emailLabel" promptText="Электронная почта" style="-fx-pref-width: 300; -fx-padding: 5;" />
+        <HBox spacing="15" style="-fx-padding: 5;">
+            <RadioButton fx:id="maleRadio" cache="true" mnemonicParsing="false" text="М">
+                <toggleGroup>
+                    <ToggleGroup fx:id="genderToggleGroup" />
+                </toggleGroup></RadioButton>
+            <RadioButton fx:id="femaleRadio" mnemonicParsing="false" text="Ж" toggleGroup="$genderToggleGroup" />
+        </HBox>
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 10;">
+            <Button fx:id="cancelButton" onAction="#closeModal" text="Отмена" prefWidth="120" style="-fx-background-color: #f1f1f1; -fx-border-radius: 5; -fx-font-size: 14px;" />
+            <Button fx:id="addButton" onAction="#addUser" text="Добавить" prefWidth="120" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-border-radius: 5; -fx-font-size: 14px;" />
+        </HBox>
+    </VBox>
+</AnchorPane>

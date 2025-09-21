@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/22.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cinemasystemclient.controllers.Schedule">
+    <top>
+
+    </top>
+    <center>
+        <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <ChoiceBox fx:id="dayBox" layoutX="25.0" layoutY="255.0" onAction="#getDataSeances" prefWidth="150.0" />
+            <Label layoutX="25.0" layoutY="233.0" prefHeight="18.0" prefWidth="150.0" text="Выберите дату">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <ScrollPane layoutX="200.0" layoutY="100.0" prefHeight="492.0" prefWidth="699.0">
+                <VBox fx:id="seancesList" layoutX="10" layoutY="10" spacing="5.0">
+
+                </VBox>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+            </ScrollPane>
+            <Label fx:id="currDaySeances" layoutX="212.0" layoutY="54.0" prefHeight="38.0" prefWidth="482.0" text="Label">
+               <font>
+                  <Font size="26.0" />
+               </font>
+            </Label>
+         </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="rootPane" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cinemasystemclient.controllers.CinemaHall">
+    <top>
+        <Label alignment="CENTER" prefHeight="70.0" prefWidth="900.0" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Экран">
+         <BorderPane.margin>
+            <Insets bottom="10.0" />
+         </BorderPane.margin></Label>
+    </top>
+    <center>
+        <VBox fx:id="seatingArea" alignment="CENTER" prefHeight="519.0" prefWidth="594.0" spacing="10">
+
+        </VBox>
+    </center>
+    <left>
+        <VBox fx:id="reservationManagement" alignment="TOP_CENTER" spacing="10" visible="false">
+            <Label text="Таймер брони" />
+            <Label fx:id="timerLabel" style="-fx-font-size: 14px;" text="30:00" />
+        </VBox>
+    </left>
+    <right>
+        <VBox fx:id="payBlock" visible="false">
+            <Label fx:id="infoLoginLabel" prefWidth="141.0" style="-fx-font-size: 14px; -fx-font-weight: bold;" text="Логин пользователя">
+            <VBox.margin>
+               <Insets left="5.0" />
+            </VBox.margin></Label>
+            <TextField fx:id="loginField" disable="true" prefHeight="28.0" prefWidth="182.0" promptText="Введите логин" style="-fx-background-color: transparent; -fx-border-color: #696969; -fx-border-width: 0px 0px 2px 0px;">
+            <VBox.margin>
+               <Insets bottom="3.0" left="5.0" top="5.0" />
+            </VBox.margin>
+            </TextField>
+         <Label fx:id="loginErrLabel" prefHeight="12.0" prefWidth="145.0" text="Label" visible="false">
+            <VBox.margin>
+               <Insets bottom="5.0" />
+            </VBox.margin>
+            <font>
+               <Font size="8.0" />
+            </font>
+         </Label>
+         <HBox prefHeight="11.0" prefWidth="206.0">
+            <children>
+               <Label fx:id="label1" style="-fx-font-weight: bold;" text="Цена: ">
+                  <HBox.margin>
+                     <Insets left="5.0" />
+                  </HBox.margin>
+               </Label>
+               <Label fx:id="orderPriceLabel" text="Label">
+                  <HBox.margin>
+                     <Insets />
+                  </HBox.margin>
+               </Label>
+            </children>
+            <VBox.margin>
+               <Insets bottom="10.0" />
+            </VBox.margin>
+         </HBox>
+         <HBox prefHeight="18.0" prefWidth="206.0">
+            <children>
+               <Label fx:id="label2" style="-fx-font-weight: bold;" text="Ваш баланс: ">
+                  <HBox.margin>
+                     <Insets left="5.0" />
+                  </HBox.margin>
+               </Label>
+               <Label fx:id="userCashLabel" text="Label" />
+            </children>
+            <opaqueInsets>
+               <Insets />
+            </opaqueInsets>
+            <VBox.margin>
+               <Insets bottom="15.0" />
+            </VBox.margin>
+         </HBox>
+            <Button fx:id="payButton" onAction="#onPayButtonClick" text="Оплатить билет">
+            <VBox.margin>
+               <Insets left="50.0" />
+            </VBox.margin></Button>
+        </VBox>
+    </right>
+</BorderPane>
